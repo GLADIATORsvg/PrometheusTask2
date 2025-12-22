@@ -1,3 +1,5 @@
-const appPort = process.env.APP_PORT || 3000;
+const PORT = 8080;
 
-module.exports = 8080;
+app.listen(PORT, '0.0.0.0', () => {
+  console.log(`Server running on port ${PORT}`);
+});
