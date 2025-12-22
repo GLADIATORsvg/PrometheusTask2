@@ -35,4 +35,8 @@ app.use(async function(ctx) {
   return ctx.render('user', { user });
 });
 
-if (!module.parent) app.listen(appPort);
+if (!module.parent) {
+  app.listen(appPort, '0.0.0.0', () => {
+    console.log(`Server running on port ${appPort}`);
+  });
+}
