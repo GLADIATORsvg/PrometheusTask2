@@ -23,3 +23,7 @@ jobs:
           wait-on: http://localhost:8080
           wait-on-timeout: 60
 
+      - name: Show container logs
+        run: docker compose logs
+
+
